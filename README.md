@@ -6,7 +6,7 @@ I design AI-enabled delivery workflows that reduce repetitive coordination and g
 
 ## Agentic delivery portfolio
 
-Three workflows in **Fieldlane**, a fictional home-services marketplace. The demonstrations use OpenAI agents, Gmail, Notion, and Relay, a purpose-built private agent command center.
+Three workflows in **Fieldlane**, a fictional home-services marketplace. The demonstrations use OpenAI agents, Gmail, Notion, and Digvijay’s Agent Command Center, a purpose-built private dashboard.
 
 | Workflow | Delivery problem | Status |
 | :--- | :--- | :--- |
