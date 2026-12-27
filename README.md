@@ -11,8 +11,8 @@ Three workflows in **Fieldlane**, a fictional home-services marketplace. The dem
 | Workflow | Delivery problem | Status |
 | :--- | :--- | :--- |
 | [01 · Requirements Agent](cases/01-requirements-agent/README.md) | Unstructured stakeholder requests and manual story preparation | Core workflow verified; walkthrough pending |
-| [02 · Standup Agent](cases/02-standup-agent/README.md) | Repetitive status reviews obscure blockers | In development |
-| [03 · Delivery Risk Agent](cases/03-delivery-risk-agent/README.md) | Threats to must-have commitments surface too late | In development |
+| [02 · Standup Agent](cases/02-standup-agent/README.md) | Repetitive status reviews obscure blockers | Core snapshot verified; walkthrough pending |
+| [03 · Delivery Risk Agent](cases/03-delivery-risk-agent/README.md) | Threats to must-have commitments surface too late | Core snapshot verified; walkthrough pending |
 
 ## My approach
 
