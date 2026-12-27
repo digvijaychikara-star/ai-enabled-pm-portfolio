@@ -21,7 +21,7 @@ flowchart LR
     E --> G
 ```
 
-The agent compares dated ticket status and comment evidence from the fictional sprint, prioritize blockers, surface active items needing a progress update, and omit routine progress unless a handoff requires intervention.
+The agent compares dated ticket status and comment evidence from the fictional sprint, prioritizes blockers, surfaces active items needing a meaningful progress update, and omits routine progress unless a handoff requires intervention.
 
 ## Human decision and guardrails
 
@@ -32,7 +32,7 @@ The agent compares dated ticket status and comment evidence from the fictional s
 
 ## Verified simulation evidence
 
-The agent read six fictional Current Sprint tickets from Notion and compared an actual saved baseline with subsequent staged comments and status changes. It surfaced **two discussion items**: an explicit booking retry blocker and an active ticket with no visible progress update. Four tickets required no discussion, including completed QA, routine progress and planned work. The private Relay report was saved and read back. This is a point-in-time simulation, not an automatic live sprint monitor.
+The agent read six fictional Current Sprint tickets from Notion and compared an actual saved baseline with subsequent staged comments and status changes. It surfaced **two discussion items**: an explicit booking retry blocker and a vague developer update that stated work was on track but did not identify the component, work completed, outcome or next step. The agent explains the blocker in plain language and suggests practical owner-specific steps; it requests clarification of vague evidence rather than treating it as either progress or inactivity. Four tickets required no discussion, including completed QA, routine progress and planned work. The private Command Center report was saved and read back. This is a point-in-time simulation, not an automatic live sprint monitor.
 
 ## Walkthrough
 
