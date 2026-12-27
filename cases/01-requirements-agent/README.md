@@ -17,7 +17,7 @@ flowchart LR
     C -->|Yes| D[Developer-ready draft]
     C -->|Ambiguous| E[Clarification needed]
     C -->|Duplicate or overlap| F[Link to existing scope]
-    D --> G[PM reviews in Relay and Notion]
+    D --> G[PM reviews in the Command Center and Notion]
     G --> H[PM selects sprint or backlog]
     H --> I[Notion board updates]
 ```
@@ -34,7 +34,7 @@ A five-email intake batch sent between dedicated demonstration inboxes produced:
 | Required clarification | 1 |
 | Duplicate or already-covered scope | 2 |
 
-Two PM decisions were tested through the approval workflows; the native Notion handoff placed the approved record into the selected sprint. Relay uses periodic reconciliation, not instantaneous synchronization with Notion. These results are from a controlled simulation, not a production service-level claim.
+Two PM decisions were tested through the approval workflows; the native Notion handoff placed the approved record into the selected sprint. The Command Center uses periodic reconciliation, not instantaneous synchronization with Notion. These results are from a controlled simulation, not a production service-level claim.
 
 ## Decision and guardrails
 
@@ -47,7 +47,7 @@ Two PM decisions were tested through the approval workflows; the native Notion h
 
 1. Show the fictional request in the email inbox.
 2. Show the corresponding sprint board before the decision.
-3. Review the agent's structured story and acceptance criteria in Relay.
+3. Review the agent's structured story and acceptance criteria in the Command Center.
 4. Open the exact Notion draft and assign the sprint.
 5. Show the same story now in the sprint board.
 
