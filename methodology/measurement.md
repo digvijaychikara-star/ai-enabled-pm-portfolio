@@ -9,6 +9,12 @@ The demos use a fictional delivery project and synthetic scenarios. Each workflo
 | Requirements | Manual intake and story preparation vs assisted review | Minutes per request, duplicate rate, completeness, approval-to-board time |
 | Standup | Round-robin preparation vs evidence-led agenda | Preparation and meeting duration, actionable blockers, false alerts |
 | Delivery Risk | Manual board review vs evidence-led risk brief | Critical risks surfaced, lead time to intervention, false positives, missed risks |
+| Stakeholder Briefing | Manual report drafting vs audience-specific brief | Preparation minutes, accuracy, relevance, duplicate requests, review-to-delivery time |
+| Project Records | Manual decision and closure documentation vs evidence-led record | Decision/action coverage, source traceability, contradictions, time to prepare handover |
+
+## Karmiq pilot measurement
+
+Track product discovery-to-request conversion, provider response, profile completeness, duplicate request rates, repeat usage and trust issues after a consented pilot. Stage-specific QA evidence is separate from actual customer and business metrics; none are claimed yet.
 
 ## Evidence checklist
 

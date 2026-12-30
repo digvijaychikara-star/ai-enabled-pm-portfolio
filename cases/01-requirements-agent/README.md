@@ -34,7 +34,9 @@ A five-email intake batch sent between dedicated demonstration inboxes produced:
 | Required clarification | 1 |
 | Duplicate or already-covered scope | 2 |
 
-Two PM decisions were tested through the approval workflows; the native Notion handoff placed the approved record into the selected sprint. The Command Center uses periodic reconciliation, not instantaneous synchronization with Notion. These results are from a controlled simulation, not a production service-level claim.
+The expanded nine-email demonstration has six structured new stories, one clarification request and two duplicate or overlapping requests identified. Three additional stories (photo upload, private provider photo access, and acceptance notification) were approved to the product backlog, and then used as inputs to the [cross-agent rehearsal](../06-cross-agent-rehearsal/README.md).
+
+Two initial PM decisions were tested through the approval workflows; the native Notion handoff placed the approved record into the selected sprint. The Command Center uses periodic reconciliation, not instantaneous synchronization with Notion. Notion remains the source of truth; a later placement change after prior approval may require manual reconciliation. These results are from a controlled simulation, not a production service-level claim.
 
 ## Decision and guardrails
 
